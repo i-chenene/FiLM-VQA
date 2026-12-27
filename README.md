@@ -94,3 +94,7 @@ These are the settings of our run, which we stopped after 40,000 iterations. The
 
 - **Iliès Chenene**
 - **Valentin Porlier**
+
+## License
+
+The code in [`clevr/`](clevr) is adapted from [ethanjperez/film](https://github.com/ethanjperez/film) and keeps its license, [CC BY-NC 4.0](clevr/LICENSE): you can reuse it with credit, but not commercially. The CLEVR dataset has its own license, [CC BY 4.0](clevr/data/LICENSE.txt).
